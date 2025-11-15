@@ -44,12 +44,18 @@ MODEL_PRESETS = {
         'model_4',
         'model_5',
     ),
+    'monomer_ptm_1': (
+        'model_1_ptm',
+    ),
     'monomer_ptm': (
         'model_1_ptm',
         'model_2_ptm',
         'model_3_ptm',
         'model_4_ptm',
         'model_5_ptm',
+    ),
+    'multimer_1': (
+        'model_1_multimer_v3',
     ),
     'multimer': (
         'model_1_multimer_v3',
